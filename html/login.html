@@ -1,33 +1,33 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>LogIn</title>
-	<link rel="stylesheet" href="../css/login.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | Glory Star Company</title>
+    <meta name="description" content="Demostración de Glory Star Company, proyecto de TFG de DAM.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/login.css">
 </head>
 <body>
-	<div class="container" id="container">
+    <main class="container">
+        <a class="logo" href="index.html"><img src="../img/logo.png" alt="Glory Star Company, inicio" width="361" height="150"></a>
+        <h1>Crear cuenta</h1>
+        <p class="aviso">Es una demostración: no se crea ninguna cuenta ni se guarda nada. No uses una contraseña real.</p>
+        <form data-demo="Formulario correcto. En la aplicación real se crearía la cuenta.">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" autocomplete="off" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" autocomplete="off" required>
+            <label for="clave">Contraseña (mínimo 8 caracteres)</label>
+            <input type="password" id="clave" autocomplete="off" minlength="8" required>
+            <button type="submit">Registrarse</button>
+            <p class="estado" role="status"></p>
+        </form>
+    </main>
 
-		<div class="form-container sign-up-container">
-			<form action="#">
-				<div class="logo">
-					<img src="../img/logo.png" alt="Game Logo">
-				</div>
-	
-				<h1>Create Account</h1>
-				<span>or use your email for registration</span>
-				<input type="text" placeholder="Name" />
-				<input type="email" placeholder="Email" />
-				<input type="password" placeholder="Password" />
-				<button>Sign In</button>
-		</div>
-	</div>
-	
-	<footer>
-	</footer>
+    <script src="../js/demo.js"></script>
 </body>
 </html>
-
-

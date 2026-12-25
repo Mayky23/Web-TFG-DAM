@@ -3,71 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Soporte | Glory Star Company</title>
+    <meta name="description" content="Contacta con el equipo de soporte de Glory Star Company.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Madimi+One&display=swap" rel="stylesheet">
-
-    <title>Glory Star Company</title>
     <link rel="stylesheet" href="../css/support.css">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <img id="logo" src="../img/logo.png" alt="Game Logo" onclick="irAPaginaMain()">
-        </div>
-        <nav>
+        <a class="logo" href="index.html"><img src="../img/logo.png" alt="Glory Star Company, inicio" width="361" height="150"></a>
+        <nav aria-label="Principal">
             <ul>
-                <li><a href="../html/support.html">Support</a></li>
-                <li><a href="../html/aboutus.html">About Us</a></li>
+                <li><a href="support.html" aria-current="page">Soporte</a></li>
+                <li><a href="aboutus.html">Quiénes somos</a></li>
             </ul>
         </nav>
         <div class="user-actions">
-
-            <img id="botonImagen" src="../img/logIn.png" alt="LOG IN" onclick="irAPaginaLogIn()">
-
-            <img id="botonImagen" src="../img/store.png" alt="STORE" onclick="irAPaginaStore()">
+            <a href="login.html"><img src="../img/logIn.png" alt="Crear cuenta" width="60" height="60"></a>
+            <a href="store.html"><img src="../img/store.png" alt="Tienda" width="60" height="60"></a>
         </div>
     </header>
 
-    <div class="container">
-        <section class="columnaImg">
-            <img src="../img/support.png" alt="Support">
-        </section>
-        <section class="columnaText">
-            <h2>¿ Necesitas ayuda ?</h2>
-            <p>
-                Estamos aquí para ayudarte,<br> por ese motivo ponemos a nuestro equipo <br>de atención al cliente a tu completa disposición.
-            </p>
-        </section>
+    <main>
+        <div class="container">
+            <img src="../img/support.png" alt="" width="278" height="300">
+            <section class="columnaText">
+                <h1>¿Necesitas ayuda?</h1>
+                <p>Estamos aquí para ayudarte, por ese motivo ponemos a nuestro equipo de atención al cliente a tu completa disposición.</p>
+            </section>
+        </div>
 
         <hr>
 
-        <section class="formularioSoporte">
-            <h2>Formulario de Soporte Técnico</h2>
-            <form id="formulario" action="#" method="post">
+        <section class="formularioSoporte" aria-labelledby="formulario-titulo">
+            <h2 id="formulario-titulo">Formulario de Soporte Técnico</h2>
+            <form id="formulario">
                 <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="nombre" required>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" required>
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="email" autocomplete="email" required>
                 <label for="mensaje">Mensaje:</label>
                 <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
-                <button type="button" onclick="enviarFormulario()">Enviar</button>
+                <button type="submit">Enviar</button>
+                <p id="estadoFormulario" role="status"></p>
             </form>
         </section>
-        
-    </div>
-
-    <hr>
+    </main>
 
     <footer>
         <div class="textoBotonContainer">
             <p><b>¿Quieres trabajar con nosotros?</b></p>
-            <button>Enviar CV</button>
+            <a class="boton-cv" href="support.html">Enviar CV</a>
         </div>
-        <div class="workersImg">
-            <img src="../img/workers.png" alt="Game Logo">
-        </div>
+        <img class="workersImg" src="../img/workers.png" alt="" width="275" height="150" loading="lazy">
         <p><b>Esta web está creada como parte del proyecto TFG de DAM en Medac</b></p>
     </footer>
 

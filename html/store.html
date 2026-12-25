@@ -3,137 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Tienda | Glory Star Company</title>
+    <meta name="description" content="Camisetas, libretas, tazas y llaveros de Glory Star Company.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Madimi+One&display=swap" rel="stylesheet">
-
-    <title>Glory Star Company</title>
     <link rel="stylesheet" href="../css/store.css">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <img id="logo" src="../img/logo.png" alt="Game Logo" onclick="irAPaginaMain()">
-        </div>
-        <nav>
+        <a class="logo" href="index.html"><img src="../img/logo.png" alt="Glory Star Company, inicio" width="361" height="150"></a>
+        <nav aria-label="Principal">
             <ul>
-                <li><a href="../html/support.html">Support</a></li>
-                <li><a href="../html/aboutus.html">About Us</a></li>
+                <li><a href="support.html">Soporte</a></li>
+                <li><a href="aboutus.html">Quiénes somos</a></li>
             </ul>
         </nav>
         <div class="user-actions">
-
-            <img id="botonImagen" src="../img/logIn.png" alt="LOG IN" onclick="irAPaginaLogIn()">
-
-            <img id="botonImagen" src="../img/store.png" alt="STORE" onclick="irAPaginaStore()">
+            <a href="login.html"><img src="../img/logIn.png" alt="Crear cuenta" width="60" height="60"></a>
+            <a href="store.html" aria-current="page"><img src="../img/store.png" alt="Tienda" width="60" height="60"></a>
         </div>
     </header>
 
-    <div class="container">
-        <section class="columnaImg">
-            <img src="../img/movil.png" alt="Game image">
-        </section>
-        <section class="columnaText">
-            <h2>Un regalo para ti o tus amigos</h2>
-
-            <p>
-                Puedes comprar productos de merchandising <br> para ti,para tus familiares o amigos.<br>¡Demuestrales cuánto te imporatan!
-            </p>
-        </section>
-    </div>
-
-    <hr>
-
-    <div class="container">
-        <div class="item">
-            <div class="contenido">
-                <img src="../img/merch/camiseta.png" alt="Objeto1">
-            </div>
-            <div class="precio">
-                <p><b>25 €</b></p>
-            </div>
-            <div class="contador">
-                <button class="decrement"><b>-</b></button>
-                <span class="counter"><b>0</b></span>
-                <button class="increment"><b>+</b></button>
-            </div>
-            <button class="comprar" onclick="irAPaginaPagos()">Comprar</button>
+    <main>
+        <div class="container">
+            <img src="../img/movil.png" alt="" width="131" height="254">
+            <section class="columnaText">
+                <h1>Un regalo para ti o tus amigos</h1>
+                <p>Puedes comprar productos de merchandising para ti, para tus familiares o amigos. ¡Demuéstrales cuánto te importan!</p>
+            </section>
         </div>
-        <div class="item">
-            <div class="contenido">
-                <img src="../img/merch/libreta.png" alt="Objeto1">
-            </div>
-            <div class="precio">
-                <p><b>25 €</b></p>
-            </div>
-            <div class="contador">
-                <button class="decrement"><b>-</b></button>
-                <span class="counter"><b>0</b></span>
-                <button class="increment"><b>+</b></button>
-            </div>
-            <button class="comprar" onclick="irAPaginaPagos()">Comprar</button>
-        </div>
-        <div class="item">
-            <div class="contenido">
-                <img src="../img/merch/Taza.png" alt="Objeto1">
-            </div>
-            <div class="precio">
-                <p><b>25 €</b></p>
-            </div>
-            <div class="contador">
-                <button class="decrement"><b>-</b></button>
-                <span class="counter"><b>0</b></span>
-                <button class="increment"><b>+</b></button>
-            </div>
-            <button class="comprar" onclick="irAPaginaPagos()">Comprar</button>
-        </div>
-        <div class="item">
-            <div class="contenido">
-                <img src="../img/merch/llavero.png" alt="Objeto1">
-            </div>
-            <div class="precio">
-                <p><b>25 €</b></p>
-            </div>
-            <div class="contador">
-                <button class="decrement"><b>-</b></button>
-                <span class="counter"><b>0</b></span>
-                <button class="increment"><b>+</b></button>
-            </div>
-            <button class="comprar" onclick="irAPaginaPagos()">Comprar</button>
-        </div>
-    </div>
 
-    <hr>
+        <hr>
 
-    <div class="container">
-        <section class="columnaImgSupport">
-            <img src="../img/support.png" alt="Support">
-        </section>
-        <section class="columnaText">
-            <h2>¿ Necesitas ayuda ?</h2>
+        <div class="productos">
+            <article class="item" data-producto="camiseta">
+                <h3>Camiseta</h3>
+                <img src="../img/merch/camiseta.png" alt="Camiseta de Glory Star Company" width="320" height="250" loading="lazy">
+                <p class="precio"></p>
+                <div class="contador">
+                    <button type="button" class="decrement" aria-label="Quitar una unidad de camiseta">−</button>
+                    <output class="counter">0</output>
+                    <button type="button" class="increment" aria-label="Añadir una unidad de camiseta">+</button>
+                </div>
+            </article>
+            <article class="item" data-producto="libreta">
+                <h3>Libreta</h3>
+                <img src="../img/merch/libreta.png" alt="Libreta de Glory Star Company" width="320" height="250" loading="lazy">
+                <p class="precio"></p>
+                <div class="contador">
+                    <button type="button" class="decrement" aria-label="Quitar una unidad de libreta">−</button>
+                    <output class="counter">0</output>
+                    <button type="button" class="increment" aria-label="Añadir una unidad de libreta">+</button>
+                </div>
+            </article>
+            <article class="item" data-producto="taza">
+                <h3>Taza</h3>
+                <img src="../img/merch/Taza.png" alt="Taza de Glory Star Company" width="320" height="250" loading="lazy">
+                <p class="precio"></p>
+                <div class="contador">
+                    <button type="button" class="decrement" aria-label="Quitar una unidad de taza">−</button>
+                    <output class="counter">0</output>
+                    <button type="button" class="increment" aria-label="Añadir una unidad de taza">+</button>
+                </div>
+            </article>
+            <article class="item" data-producto="llavero">
+                <h3>Llavero</h3>
+                <img src="../img/merch/llavero.png" alt="Llavero de Glory Star Company" width="320" height="250" loading="lazy">
+                <p class="precio"></p>
+                <div class="contador">
+                    <button type="button" class="decrement" aria-label="Quitar una unidad de llavero">−</button>
+                    <output class="counter">0</output>
+                    <button type="button" class="increment" aria-label="Añadir una unidad de llavero">+</button>
+                </div>
+            </article>
+        </div>
 
-            <p>
-                ¿Tienes más preguntas? Esperamos que no,<br>pero aquí puedes encontrar más información detallada <br>que te puede resultar útil.
-            </p>
-        </section>
-    </div>
-    <div class="Containerayuda">
-        <button class="ayuda" onclick="irAPaginaSupport()">Help</button>
-    </div>
-    
+        <div class="carrito">
+            <p id="resumenCarrito" role="status"></p>
+            <a class="comprar" id="comprar" href="pagos.html">Comprar</a>
+        </div>
+
+        <hr>
+
+        <div class="container">
+            <img src="../img/support.png" alt="" width="278" height="300" loading="lazy">
+            <section class="columnaText">
+                <h2>¿Necesitas ayuda?</h2>
+                <p>¿Tienes más preguntas? Esperamos que no, pero aquí puedes encontrar más información detallada que te puede resultar útil.</p>
+            </section>
+        </div>
+        <p class="ayuda-container"><a class="ayuda" href="support.html">Ayuda</a></p>
+    </main>
 
     <footer>
         <div class="textoBotonContainer">
             <p><b>¿Quieres trabajar con nosotros?</b></p>
-            <button>Enviar CV</button>
+            <a class="boton-cv" href="support.html">Enviar CV</a>
         </div>
-        <div class="workersImg">
-            <img src="../img/workers.png" alt="Game Logo">
-        </div>
+        <img class="workersImg" src="../img/workers.png" alt="" width="275" height="150" loading="lazy">
         <p><b>Esta web está creada como parte del proyecto TFG de DAM en Medac</b></p>
     </footer>
 
+    <script src="../js/carrito.js"></script>
     <script src="../js/store.js"></script>
 </body>
 </html>

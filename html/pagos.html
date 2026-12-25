@@ -1,30 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TPV Payment</title>
+    <title>Pago | Glory Star Company</title>
+    <meta name="description" content="Demostración de Glory Star Company, proyecto de TFG de DAM.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/pagos.css">
 </head>
 <body>
-    <div class="container">
-        <form action="#">
-            <div class="pagos">
-                <img src="../img/pagos.png" alt="Visa Mastercard">
-            </div>
-
-            <h1>Make Payment</h1>
-            <span>Enter your payment details</span>
-            <input type="text" placeholder="Cardholder Name" />
-            <input type="text" placeholder="Card Number" />
-            <div class="expiry-cvv">
-                <input type="text" placeholder="MM/YY" />
-                <input type="text" placeholder="CVV" />
-            </div>
-            <button>Pay Now</button>
+    <main class="container">
+        <img src="../img/pagos.png" alt="Visa, Mastercard, American Express y PayPal" width="300" height="47">
+        <h1>Pago</h1>
+        <p class="aviso">Es una demostración: no se cobra ni se envía nada. No escribas los datos de una tarjeta real.</p>
+        <ul class="pedido" id="pedido"></ul>
+        <p class="total" id="total"></p>
+        <form id="formularioPago" data-demo="Pago simulado correctamente. ¡Gracias por tu compra!">
+            <label for="titular">Titular</label>
+            <input type="text" id="titular" autocomplete="off" required>
+            <label for="tarjeta">Número de tarjeta de prueba</label>
+            <input type="text" id="tarjeta" inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242" pattern="(4242 ?){4}" title="Usa el número de prueba 4242 4242 4242 4242" required>
+            <button type="submit">Pagar</button>
+            <p class="estado" role="status"></p>
         </form>
-    </div>
-    <footer>
-    </footer>
+        <p><a href="store.html">Volver a la tienda</a></p>
+    </main>
+
+    <script src="../js/carrito.js"></script>
+    <script src="../js/pagos.js"></script>
+    <script src="../js/demo.js"></script>
 </body>
 </html>

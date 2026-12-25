@@ -3,62 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Quiénes somos | Glory Star Company</title>
+    <meta name="description" content="El equipo de Glory Star Company, proyecto de TFG de DAM.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Madimi+One&display=swap" rel="stylesheet">
-
-    <title>Glory Star Company</title>
     <link rel="stylesheet" href="../css/aboutus.css">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <img id="logo" src="../img/logo.png" alt="Game Logo" onclick="irAPaginaMain()">
-        </div>
-        <nav>
+        <a class="logo" href="index.html"><img src="../img/logo.png" alt="Glory Star Company, inicio" width="361" height="150"></a>
+        <nav aria-label="Principal">
             <ul>
-                <li><a href="../html/support.html">Support</a></li>
-                <li><a href="../html/aboutus.html">About Us</a></li>
+                <li><a href="support.html">Soporte</a></li>
+                <li><a href="aboutus.html" aria-current="page">Quiénes somos</a></li>
             </ul>
         </nav>
         <div class="user-actions">
-
-            <img id="botonImagen" src="../img/logIn.png" alt="LOG IN" onclick="irAPaginaLogIn()">
-
-            <img id="botonImagen" src="../img/store.png" alt="STORE" onclick="irAPaginaStore()">
+            <a href="login.html"><img src="../img/logIn.png" alt="Crear cuenta" width="60" height="60"></a>
+            <a href="store.html"><img src="../img/store.png" alt="Tienda" width="60" height="60"></a>
         </div>
     </header>
 
-    <div class="container">
-        <section class="columnaImg">
-            <img src="../img/default.png" alt="Support">
-        </section>
+    <main>
         <section class="columnaText">
-            <h2>Conoce a nuestro equipo</h2>
+            <h1>Conoce a nuestro equipo</h1>
         </section>
-        
-        <section class="team">
-            <img src="../img/team/aom.png" alt="Alejandro Ortega Maldonado">
-            <img src="../img/team/mardh.png" alt="Miguel Ángel Roldán de Haro">
-            <img src="../img/team/arg.png" alt="Aarón Rodríguez Gonzalez">
-            <img src="../img/team/ipp.png" alt="Iker Pérez Prieto">
-            <img src="../img/team/asn.png" alt="Adrián Sánchez Nieto">
 
+        <section class="team">
+            <img src="../img/team/aom.png" alt="Alejandro Ortega Maldonado" width="707" height="353">
+            <img src="../img/team/mardh.png" alt="Miguel Ángel Roldán de Haro" width="800" height="238">
+            <img src="../img/team/arg.png" alt="Aarón Rodríguez González" width="800" height="201">
+            <img src="../img/team/ipp.png" alt="Iker Pérez Prieto" width="800" height="246">
+            <img src="../img/team/asn.png" alt="Adrián Sánchez Nieto" width="800" height="250">
         </section>
-    </div>
+    </main>
 
     <footer>
         <div class="textoBotonContainer">
             <p><b>¿Quieres trabajar con nosotros?</b></p>
-            <button>Enviar CV</button>
+            <a class="boton-cv" href="support.html">Enviar CV</a>
         </div>
-        <div class="workersImg">
-            <img src="../img/workers.png" alt="Game Logo">
-        </div>
+        <img class="workersImg" src="../img/workers.png" alt="" width="275" height="150" loading="lazy">
         <p><b>Esta web está creada como parte del proyecto TFG de DAM en Medac</b></p>
     </footer>
-
-    <script src="../js/aboutus.js"></script>
 </body>
 </html>

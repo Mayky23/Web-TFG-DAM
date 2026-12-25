@@ -3,86 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Glory Star Company</title>
+    <meta name="description" content="Juegos de mesa clásicos para el móvil: tres en raya, hundir la flota y muchos más.">
+    <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Madimi+One&display=swap" rel="stylesheet">
-
-    <title>Glory Star Company</title>
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <img id="logo" src="../img/logo.png" alt="Game Logo" onclick="irAPaginaMain()">
-        </div>
-        <nav>
+        <a class="logo" href="index.html"><img src="../img/logo.png" alt="Glory Star Company, inicio" width="361" height="150"></a>
+        <nav aria-label="Principal">
             <ul>
-                <li><a href="../html/support.html">Support</a></li>
-                <li><a href="../html/aboutus.html">About Us</a></li>
+                <li><a href="support.html">Soporte</a></li>
+                <li><a href="aboutus.html">Quiénes somos</a></li>
             </ul>
         </nav>
         <div class="user-actions">
-
-            <img id="botonImagen" src="../img/logIn.png" alt="Log In" onclick="irAPaginaLogIn()">
-
-            <img id="botonImagen" src="../img/store.png" alt="Store" onclick="irAPaginaStore()">
+            <a href="login.html"><img src="../img/logIn.png" alt="Crear cuenta" width="60" height="60"></a>
+            <a href="store.html"><img src="../img/store.png" alt="Tienda" width="60" height="60"></a>
         </div>
     </header>
 
-    <div class="container">
-        <section class="columna">
-            <img src="../img/movil.png" alt="Game image">
-        </section>
-        <section class="columna">
-            <h2>Emocionantes juegos de mesa en la palma de tu mano</h2>
+    <main>
+        <div class="container">
+            <img src="../img/movil.png" alt="" width="131" height="254">
+            <section class="columna">
+                <h1>Emocionantes juegos de mesa en la palma de tu mano</h1>
+                <p>
+                    ¡Revive la nostalgia de los clásicos juegos de mesa como el tres en raya, el UNO, el hunde la flota, y muchos más
+                    que pronto estarán disponibles en nuestras próximas aplicaciones! ¿Qué estás esperando? Descarga ahora y prepárate
+                    para disfrutar de horas interminables de diversión y entretenimiento con tus amigos y familiares.
+                </p>
+                <img class="iconoDownload" src="../img/IconosDownload.png" alt="Próximamente en App Store y Google Play" width="334" height="80">
+            </section>
+        </div>
 
-            <p>
-                ¡Revive la nostalgia de los clásicos juegos de mesa como el tres en raya,<br> el UNO, el hunde la flota, y muchos más que pronto estarán disponibles<br> en nuestras próximas aplicaciones! ¿Qué estás esperando? Descarga <br>ahora y prepárate para disfrutar de horas interminables de diversión<br> y entretenimiento con tus amigos y familiares.
-            </p>
+        <hr>
 
-            <div class="iconoDownload">
-                <img src="../img/IconosDownload.png" alt="Download">
+        <section class="imagen-container" aria-labelledby="juegos">
+            <h2 id="juegos">¿Qué juegos ofrecemos?</h2>
+            <img src="../img/default.png" id="imagenMostrada" alt="Imagen 1 de 3">
+            <div class="paginacion">
+                <button type="button" data-imagen="default.png" aria-label="Ver imagen 1" aria-current="true">1</button>
+                <button type="button" data-imagen="workers.png" aria-label="Ver imagen 2">2</button>
+                <button type="button" data-imagen="movil.png" aria-label="Ver imagen 3">3</button>
             </div>
         </section>
-    </div>
 
-    <hr>
-    <!-- Contenido de la página -->
-    <div class="imagen-container">
-        <h2>¿Que juegos ofrecemos?</h2>
-        <img src="../img/default.png" id="imagenMostrada" alt="Imagen 1">
-    </div>
-    
-    <div class="splide__pagination">
-        <button class="splide__pagination__page"></button>
-        <button class="splide__pagination__page"></button>
-        <button class="splide__pagination__page"></button>
-        <!-- Añade más botones de paginación según sea necesario -->
-    </div>
-    <hr>
-    
-    <div class="containerBestplayer">
-        <section class="columnaimg">
-            <img src="../img/playerdelmes.png" alt="Game Logo">
-        </section>
-        <section class="columnaTexto">
-            <h2>Conoce al jugador del mes</h2>
+        <hr>
 
-            <p>
-                Este mes, el talentoso jugador <b>Svan S. Reilly</b> ha alcanzado la impresionante marca de <b>185.000 puntos</b> en nuestro <b>torneo mensual de poker </b>.¿Te atreves a desafiar su récord y convertirte en el próximo jugador del mes? ¡Únete ahora y demuestra tus habilidades! ¡La emoción te espera en nuestra aplicación de juegos clásicos en línea!
-            </p>
-        </section>
-    </div>
+        <div class="container">
+            <img class="jugador" src="../img/playerdelmes.png" alt="Svan S. Reilly" width="70" height="88">
+            <section class="columna">
+                <h2>Conoce al jugador del mes</h2>
+                <p>
+                    Este mes, el talentoso jugador <b>Svan S. Reilly</b> ha alcanzado la impresionante marca de <b>185.000 puntos</b> en
+                    nuestro <b>torneo mensual de poker</b>. ¿Te atreves a desafiar su récord y convertirte en el próximo jugador del mes?
+                    ¡Únete ahora y demuestra tus habilidades! ¡La emoción te espera en nuestra aplicación de juegos clásicos en línea!
+                </p>
+            </section>
+        </div>
+    </main>
 
     <footer>
         <div class="textoBotonContainer">
             <p><b>¿Quieres trabajar con nosotros?</b></p>
-            <button>Enviar CV</button>
+            <a class="boton-cv" href="support.html">Enviar CV</a>
         </div>
-        <div class="workersImg">
-            <img src="../img/workers.png" alt="Game Logo">
-        </div>
+        <img class="workersImg" src="../img/workers.png" alt="" width="275" height="150" loading="lazy">
         <p><b>Esta web está creada como parte del proyecto TFG de DAM en Medac</b></p>
     </footer>
 
