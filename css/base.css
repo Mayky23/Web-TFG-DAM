@@ -1,0 +1,132 @@
+/* Estilos comunes: cabecera, menú, pie y piezas que se repiten. */
+:root {
+    --azul: #0000ff;
+    --celeste: #6ac4ff;
+    --amarillo: #ffff00;
+    --degradado: linear-gradient(to right, var(--azul), var(--celeste));
+    --titulos: "Madimi One", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--celeste);
+}
+
+img { max-width: 100%; height: auto; }
+
+h1, h2, h3 { font-family: var(--titulos); font-weight: 400; letter-spacing: 1px; }
+h1, h2 { font-size: 1.6rem; }
+
+p { line-height: 1.4; }
+
+a:focus-visible, button:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+
+/* ---------- Cabecera ---------- */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px 30px;
+    padding: 20px;
+    background: var(--degradado);
+}
+
+.logo img {
+    display: block;
+    width: auto;
+    height: 150px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 50px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    font-family: var(--titulos);
+    font-size: x-large;
+    color: var(--amarillo);
+    text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
+
+.user-actions { display: flex; gap: 30px; }
+.user-actions a { padding-bottom: 6px; border-bottom: 3px solid transparent; }
+.user-actions a:hover, .user-actions a[aria-current] { border-color: var(--amarillo); }
+.user-actions img { display: block; width: 60px; height: 60px; object-fit: contain; }
+
+/* ---------- Contenido ---------- */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 30px;
+    margin: 30px 20px;
+}
+
+.columnaText {
+    max-width: 420px;
+    padding: 15px 20px;
+    background-color: var(--amarillo);
+    border-radius: 20px;
+}
+
+.columnaText h1, .columnaText h2 { margin: 0; }
+.columnaText p { margin: 10px 0 0; }
+
+hr {
+    width: min(900px, 90%);
+    height: 3px;
+    border: none;
+    border-radius: 25px;
+    background: var(--degradado);
+}
+
+/* ---------- Pie ---------- */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px 40px;
+    margin-top: 50px;
+    padding: 20px 30px;
+    background: var(--degradado);
+    color: #fff;
+}
+
+/* El degradado acaba en celeste: el texto blanco no se leería bien sin sombra. */
+footer p { margin: 0; text-shadow: 0 0 6px #00008b, 0 0 2px #00008b; }
+
+.textoBotonContainer { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+
+.boton-cv {
+    padding: 1em 1.8em;
+    border-radius: 5px;
+    background: #c0392b;
+    box-shadow: #8e2a1f 0 6px 0;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.boton-cv:hover { background: #d64533; }
+.workersImg { width: auto; height: 150px; }
+
+@media (max-width: 768px) {
+    header, footer { flex-direction: column; text-align: center; }
+    .logo img { height: 110px; }
+}

@@ -1,236 +1,43 @@
-/* -------------------- header ----------------------------------------------------- */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    background: linear-gradient(to right, #0000FF, #6ac4ff);
-    color: #fff;
-}
-
-.logo img {
-    height: 150px;
-}
-
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-}
-
-nav ul li {
-    display: inline;
-    margin-right: 20px;
-}
-
-nav ul li a {
-    text-decoration: none;
-    font-family: "Madimi One", sans-serif;
-    color: rgb(251, 255, 0);
-    margin:25px;
-    font-size: x-large;
-}
-
-.user-actions {
-    margin-left: 50px; /* Esto colocará los íconos al extremo derecho */
-}
-
-.user-actions img {
-    width: 60px;
-    height: 60px;
-    margin: 20px;
-    margin-left: 10px; /* Ajusta el margen entre los íconos */
-}
-
-.container {
-    display: flex;
-    text-align: left;
-    align-items: center; /* Centra los elementos verticalmente */
-    margin: 20px;
-}
-
-/* -------------------- body ----------------------------------------------------- */
-
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #6ac4ff;
-}
-
-.container {
-    display: flex;
-    flex-direction: column; /* Cambia la dirección de flexión a vertical */
-    justify-content: center; /* Centra verticalmente */
-    align-items: center; /* Centra horizontalmente */
-}
-
-.columnaImg {
-    width: 300px; /* Ajusta el ancho de la columna de la imagen */
-    height: 300px; /* Ajusta la altura de la columna de la imagen */
-    display: flex;
-    justify-content: center; /* Centra la imagen horizontalmente */
-    align-items: center; /* Centra la imagen verticalmente */
-    margin-bottom: 10px; /* Añade margen inferior para separar del texto */
-}
-
-.columnaImg img {
-    max-width: 100%; /* Asegura que la imagen se ajuste al contenedor */
-    max-height: 100%; /* Asegura que la imagen se ajuste al contenedor */
-}
-
-.columnaText {
-    background-color: yellow;
-    border-radius: 20px;
-    padding: 10px; /* Añade un espacio interno */
-}
-
-.columnaText h2 {
-    font-family: "Madimi One", sans-serif;
-    letter-spacing: 1px;
-    margin: 10px;
-}
-
-.columnaText p {
-    margin: 10px;
-}
-
-/* -------------------- formulario soporte ----------------------------------------------------- */
+/* Soporte */
+@import url("base.css");
 
 .formularioSoporte {
-    margin-top: 50px;
+    max-width: 400px;
+    margin: 40px auto;
     padding: 20px;
-    background-color: #f9f9f9;
     border-radius: 10px;
+    background-color: #f9f9f9;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    text-align: left;
 }
 
-.formularioSoporte h2 {
-    font-family: 'Madimi One', sans-serif;
-    font-size: 24px;
-    margin-bottom: 20px;
-}
-
-.formularioSoporte form {
-    display: flex;
-    flex-direction: column;
-}
-
-.formularioSoporte label {
-    font-weight: bold;
-    margin-bottom: 5px;
-}
+.formularioSoporte h2 { margin: 0 0 20px; text-align: center; }
+.formularioSoporte form { display: flex; flex-direction: column; }
+.formularioSoporte label { margin-bottom: 5px; font-weight: bold; }
 
 .formularioSoporte input,
 .formularioSoporte textarea {
+    margin-bottom: 15px;
     padding: 10px;
-    margin-bottom: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #767676;
     border-radius: 5px;
+    font: inherit;
 }
 
-.formularioSoporte textarea {
-    resize: vertical;
-}
+.formularioSoporte textarea { resize: vertical; }
 
 .formularioSoporte button {
-    padding: 10px 20px;
-    background-color: #007bff;
-    color: #fff;
+    padding: 12px 20px;
     border: none;
     border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s;
-}
-
-.formularioSoporte button:hover {
     background-color: #0056b3;
-}
-
-
-
-/* -------------------- footer ----------------------------------------------------- */
-
-
-footer {
-    margin-top: 50px;
-    position: relative;
-    bottom: 0;
-    left: 0;
-    height: auto;
-    width: 100%;
-    display: flex;
-    flex-direction: row; /* Cambia la dirección de flexión a horizontal */
-    align-items: center; /* Centra verticalmente los elementos */
-    background: linear-gradient(to right, #0000FF, #6ac4ff);
     color: #fff;
-}
-
-
-/* Estilos para el contenedor del texto y el botón */
-.textoBotonContainer {
-    display: flex;
-    flex-direction: column; /* Cambia la dirección de flexión a vertical */
-}
-
-footer p {
-margin-left: 30px;
-}
-
-/* Estilos para el botón */
-footer button {
-    width: 150px;
-    border: none;
-    background: #e74c3c;
-    color: #fff;
-    padding: 1em;
+    font: inherit;
     font-weight: bold;
-    text-transform: uppercase;
-    transition: 0.2s;
-    border-radius: 5px;
-    opacity: 0.8;
-    letter-spacing: 1px;
-    box-shadow: 0px 7px 2px #c0392b, 0px 8px 5px #000;
-    margin-top: 10px; /* Añade margen superior para separar el botón del texto */
-    margin-left: 70px;
+    cursor: pointer;
 }
 
-button:hover {
-    opacity: 1;
-}
+.formularioSoporte button:hover { background-color: #003d80; }
 
-button:active {
-    top: 4px;
-    box-shadow: #c0392b 0px 3px 2px,#000 0px 3px 5px;
-}
-
-/* Estilos para la imagen */
-.workersImg {
-    margin-right: 20px; /* Añade un espacio entre la imagen y el contenido */
-}
-
-.workersImg img {
-    height: 150px;
-}
-
-hr{
-    height: 3px;
-    width: 900px;
-    background: linear-gradient(to right, #0000FF, #6ac4ff);
-    border: none;
-    border-radius: 25px;
-}
-
-/* Estilos específicos para dispositivos móviles */
-
-@media (max-width: 768px) {
-    header {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .user-actions {
-        margin-top: 20px;
-    }
+@media (max-width: 440px) {
+    .formularioSoporte { margin: 40px 20px; }
 }
