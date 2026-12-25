@@ -1,18 +1,13 @@
-function enviarFormulario() {
-    alert("¡Formulario enviado! Le responderemos lo antes posible.");
-}
+// No hay servidor: al enviar se abre el programa de correo con el mensaje ya escrito.
+// Cambia la dirección por la del equipo.
+const CORREO_SOPORTE = "soporte@example.com";
 
-// Función para redirigir a la página de inicio de sesión abriendo una nueva ventana
-function irAPaginaLogIn() {
-    window.open("login.html", "_blank");
-}
+document.getElementById("formulario").addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    const datos = new FormData(evento.target);
+    const asunto = `Soporte: mensaje de ${datos.get("nombre")}`;
+    const cuerpo = `${datos.get("mensaje")}\n\nResponder a: ${datos.get("email")}`;
 
-  // Función para redirigir a la página de la tienda abriendo una nueva ventana
-function irAPaginaStore() {
-    window.open("store.html", "_blank");
-}
-
-// Función para redirigir a la página index abriendo una nueva ventana
-function irAPaginaMain() {
-    window.open("index.html", "_blank");
-}
+    document.getElementById("estadoFormulario").textContent = "Se ha abierto tu programa de correo. Envía el mensaje desde ahí.";
+    window.location.href = `mailto:${CORREO_SOPORTE}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+});
